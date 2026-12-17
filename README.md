@@ -28,11 +28,11 @@ dsh plugin --profile desktop add "$PWD"
 
 | 概览：本期状态 / 待兑奖 / 最近开奖 / 累计 | 录入：拍照识别草稿 + 手工票面与选号 |
 | --- | --- |
-| ![概览](https://raw.githubusercontent.com/329604421/dsh-goodluck/main/docs/screenshots/01-overview.png) | ![录入](https://raw.githubusercontent.com/329604421/dsh-goodluck/main/docs/screenshots/02-intake.png) |
+| ![概览](https://raw.githubusercontent.com/329604421/dsh-goodluck/main/docs/screenshots/01-overview.png?v=2) | ![录入](https://raw.githubusercontent.com/329604421/dsh-goodluck/main/docs/screenshots/02-intake.png?v=2) |
 | **台账：54 周 × 6 行购彩日历与购彩明细** | **推荐：两套体系 × 两个彩种，共四组** |
-| ![台账](https://raw.githubusercontent.com/329604421/dsh-goodluck/main/docs/screenshots/03-ledger.png) | ![推荐](https://raw.githubusercontent.com/329604421/dsh-goodluck/main/docs/screenshots/04-recommend.png) |
+| ![台账](https://raw.githubusercontent.com/329604421/dsh-goodluck/main/docs/screenshots/03-ledger.png?v=2) | ![推荐](https://raw.githubusercontent.com/329604421/dsh-goodluck/main/docs/screenshots/04-recommend.png?v=2) |
 | **深色主题：跟随 DSH 宿主自动切换** | |
-| ![深色台账](https://raw.githubusercontent.com/329604421/dsh-goodluck/main/docs/screenshots/05-ledger-dark.png) | |
+| ![深色台账](https://raw.githubusercontent.com/329604421/dsh-goodluck/main/docs/screenshots/05-ledger-dark.png?v=2) | |
 
 截图用仓库里的演示数据生成，不是真实账本。
 
