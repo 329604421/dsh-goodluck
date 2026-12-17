@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="好运夹 goodluck+">
+  <rect width="512" height="512" rx="112" fill="#ED945F"/>
+  <g fill="none" stroke="#242320" stroke-width="62" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="190" cy="214" r="82"/>
+    <path d="M272 214v98c0 60-40 88-90 84"/>
+  </g>
+  <g fill="none" stroke="#242320" stroke-width="58" stroke-linecap="round">
+    <path d="M404 104v92M358 150h92"/>
+  </g>
+</svg>

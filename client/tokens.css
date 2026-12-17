@@ -1,0 +1,241 @@
+/* ==========================================================================
+ * tokens.css —— 好运夹 goodluck+ · DSH 插件版 视觉令牌（唯一真相源）
+ *
+ * ★ V3（2026-12-16）：「暖纸 · 墨 · 杏橙」—— 回到品牌自己的三色，不再吃宿主冷灰。
+ *   原因：V2 把整页调成 DSH 的冷中性灰之后，插件和宿主放在一起是协调了，但整页
+ *   看起来像一张通用后台：白卡片 + 灰台面 + 黑色按钮，和「好运夹」这个温暖的品牌
+ *   对不上号（logo 是杏橙 + 炭黑 + 暖白）。V3 把宿主的中性灰换成**品牌暖白纸面**：
+ *     · 画布 = 暖纸 #F6F3EC（不是纯白，也不是米黄），卡片 = 纯白；
+ *     · 墨色文字 = 暖炭 #23211D（对白 15.6:1），主按钮 = 炭黑 #242320 + 暖白字；
+ *     · 唯一强调色 = 杏橙 #ED945F（品牌橙），AI 入口 / 中奖 / 焦点环全用它，
+ *       不再混一个 DeepSeek 蓝进来；蓝只保留给产品语义的「蓝球」。
+ *     · 深色 = 暖炭底（#141311 / #1E1C19 / #282521），杏橙不变，投影改 1px 内外环。
+ *   仍然**只写插件自己的根节点** `data-theme`，不碰宿主 <html>；值也不读宿主 token。
+ *
+ * 三条纪律：
+ *   ① 界面色一律走语义令牌，**不写死颜色**；品牌杏橙只出现在字标加号、中奖小点、
+ *      「新会话」按钮底与 AI 入口。
+ *   ② 产品语义色（号码红蓝 / 热力绿 / 待兑奖琥珀）保留，但都往暖色板上靠一档。
+ *   ③ 深浅两套**逐个令牌对应**；深色不靠投影（看不见），改用 1px 内外环表达层级。
+ *
+ * 对比度：`node scripts/check-contrast.mjs`（正文 ≥4.5、非文字 ≥3）必须全绿。
+ * 主题：浅色是默认；`:root[data-theme="dark"]` 覆盖。`data-theme` 由 app.js 写在
+ *   插件根节点上（独立预览时写在 <html> 上），**默认跟随 DSH 宿主**，可手动覆盖。
+ * ========================================================================== */
+
+:root {
+  /* ---------- 浅色 · 基础台面（暖纸） ---------- */
+  --bg-page: #F6F3EC;            /* 暖纸画布：比卡片暗一档，有温度但不发黄 */
+  --surface-card: #FFFFFF;
+  --surface-raised: #FFFFFF;
+  --surface-sunken: #F1EDE4;     /* 凹陷面：输入框 / 号码槽 / 统计格 */
+  --surface-pressed: #E8E3D7;
+  --line-subtle: rgba(36, 35, 32, 0.07);
+  --line-strong: rgba(36, 35, 32, 0.13);
+  --border-control: #8A8377;     /* 控件必要边界：对白 3.7:1 */
+
+  /* ---------- 浅色 · 文字（暖炭墨色） ---------- */
+  --text-primary: #23211D;
+  --text-secondary: #5F5A50;
+  --text-muted: #6F695D;         /* 11~12px 小字在凹陷面上也 ≥4.5:1 */
+  --text-placeholder: #8A8377;
+  --text-disabled: #B3AC9F;
+
+  /* ---------- 浅色 · 操作与强调 ---------- */
+  --action-bg: #242320;          /* 主按钮 = 品牌炭黑 */
+  --action-text: #FAF7F0;        /* 主按钮字 = 品牌暖白 */
+  --action-text-sub: #D8D2C6;
+  --action-bg-pressed: #3B3833;
+  --action-bg-disabled: #E8E3D7;
+  --action-text-disabled: #9A9386;
+
+  --selection-bg: #242320;       /* 选中 pill = 与主按钮同源（炭黑） */
+  --selection-text: #FAF7F0;
+
+  /* 强调色 = 品牌杏橙的深档，只给「AI 入口 / 文字链接 / 步骤序号」用。
+     杏橙本身太浅不能当小字，所以另给一档 --accent-text 深橙（对白 5.3:1）。 */
+  --accent: #E0844B;
+  --accent-text: #A4501D;
+  --accent-soft-bg: #FCF0E5;     /* 拍照识别卡的暖橙底 */
+  --accent-soft-border: #F3D2B8;
+  --accent-on: #FFFFFF;
+
+  --brand-orange: #ED945F;       /* 品牌杏橙：字标加号 / 中奖小点 / 新会话按钮底色 */
+
+  /* ---------- 新会话按钮（data-handoff · 品牌杏橙底 + 炭黑字） ----------
+     取自主标 goodluck+ 的杏橙加号 + 炭黑字。所有「点下去＝在 DSH 新开一个 AI 会话」
+     的入口共用这一种配色，与炭黑的普通主按钮拉开差异：杏橙本身就是提示。 */
+  --handoff-bg: #ED945F;
+  --handoff-bg-hover: #E4813F;
+  --handoff-bg-pressed: #D3722F;
+  --handoff-bg-disabled: #F6DDCE;
+  --handoff-text: #242320;       /* 炭黑对杏橙 6.7:1 */
+  --handoff-text-disabled: #A98B79;
+
+  /* ---------- 浅色 · 状态（往暖色板靠一档） ---------- */
+  --attention-bg: #FAF0DC;
+  --attention-text: #7A5211;
+  --attention-badge-bg: #E9A23B;
+  --attention-badge-text: #241B0A;
+  --reward-text: #955A07;        /* 中奖金额：琥珀深档（对白 5.6:1） */
+  --success-bg: #E3F2E6;
+  --success-text: #1D6A3B;
+  --danger-bg: #FBE6E1;
+  --danger-text: #A62B21;
+  --neutral-badge-bg: #F1EDE4;
+  --neutral-badge-text: #5F5A50;
+  --strong-badge-bg: #242320;
+  --strong-badge-text: #FAF7F0;
+
+  --overlay: rgba(24, 22, 18, 0.46);
+
+  /* 键盘焦点环：全站统一。用暖橙深档，与「选中态（炭黑）」区分开 ——
+     选中是"当前值"，焦点是"当前操作位置"。 */
+  --focus-ring: #C25F28;
+
+  /* ---------- 浅色 · 号码（产品语义，不跟主题走） ---------- */
+  --ball-red-fill: #D6352D;      /* 白字 4.77:1 */
+  --ball-blue-fill: #2F5BD8;     /* 白字 5.69:1 */
+  --ball-on-fill: #FFFFFF;
+  --ball-muted-fill: #ECE8DE;
+  --ball-muted-text: #5F5A50;
+  --ball-red-text: #B3261E;
+  --ball-blue-text: #1D4ED8;
+  --type-red-bg: #FBE9E6;
+  --type-blue-bg: #E6ECFB;
+
+  /* ---------- 浅色 · 热力（金额由浅到深；色相取 5 阶绿，0 档融进暖纸） ---------- */
+  --heat-0: #EDE9E0;
+  --heat-1: #D6E9D3;
+  --heat-2: #A8D7AE;
+  --heat-3: #3B9160;            /* 白字 3.65:1（3/4 档前景走 --heat-on-hi） */
+  --heat-4: #1C7A45;            /* 白字 5.25:1 */
+  --heat-ring: #23211D;
+  --heat-on-hi: #FFFFFF;         /* 亮档格上的前景（日期水印 / 括标） */
+
+  /* ---------- 层级（暖色投影：极淡，不靠阴影抢戏） ---------- */
+  --elev-1: 0 0 0 1px rgba(36, 35, 32, 0.055), 0 1px 2px rgba(36, 35, 32, 0.04);
+  --elev-2: 0 0 0 1px rgba(36, 35, 32, 0.08), 0 8px 24px rgba(36, 35, 32, 0.09);
+  --elev-3: 0 0 0 1px rgba(36, 35, 32, 0.10), 0 16px 48px rgba(36, 35, 32, 0.18);
+
+  /* ---------- 尺度 ---------- */
+  --cell: 44px;                  /* 日历格边长（方案 §8.2） */
+  --cell-gap: 6px;
+  --cell-pitch: 50px;
+  --radius-cell: 8px;
+  --radius-card: 16px;
+  --radius-ctl: 8px;
+  --radius-pill: 999px;
+
+  /* ---------- 字体（优先吃宿主 --dsw-alias-font-body） ---------- */
+  --font-body: var(--dsw-alias-font-body, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    "PingFang SC", "HarmonyOS Sans SC", "Hiragino Sans GB", "Microsoft YaHei UI", "Microsoft YaHei",
+    system-ui, sans-serif);
+  --font-brand: "Outfit", "Poppins", "Century Gothic", "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "SF Mono", "Cascadia Mono", "JetBrains Mono", Consolas, monospace;
+
+  /* 字号层级 */
+  --fs-title: 20px;
+  --fs-section: 15px;
+  --fs-btn: 14px;
+  --fs-body: 14px;
+  --fs-sub: 13px;
+  --fs-2: 12px;
+  --fs-micro: 11px;
+
+  --content-max: 1180px;
+}
+
+/* 深色覆盖：只覆盖令牌值，不重写任何规则（与浅色那份逐个对应） */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  /* ---------- 深色 · 基础台面（暖炭） ---------- */
+  --bg-page: #141311;
+  --surface-card: #1E1C19;
+  --surface-raised: #282521;
+  --surface-sunken: #191715;
+  --surface-pressed: #322E29;
+  --line-subtle: rgba(250, 247, 240, 0.07);
+  --line-strong: rgba(250, 247, 240, 0.13);
+  --border-control: #8C8578;
+
+  /* ---------- 深色 · 文字 ---------- */
+  --text-primary: #F4F0E7;
+  --text-secondary: #CFC8BA;
+  --text-muted: #A79F91;
+  --text-placeholder: #8C8578;
+  --text-disabled: #615C52;
+
+  /* ---------- 深色 · 操作与强调（主按钮 = 暖白） ---------- */
+  --action-bg: #F4F0E7;
+  --action-text: #1A1816;
+  --action-text-sub: #4A463F;
+  --action-bg-pressed: #E2DCD0;
+  --action-bg-disabled: #322E29;
+  --action-text-disabled: #8C8578;
+
+  --selection-bg: #F4F0E7;
+  --selection-text: #1A1816;
+
+  --accent: #F0A272;
+  --accent-text: #F3AE80;
+  --accent-soft-bg: #2A211B;
+  --accent-soft-border: #45352A;
+  --accent-on: #1A1816;
+
+  --brand-orange: #ED945F;
+
+  /* 新会话按钮：深色下仍是平涂品牌杏橙 + 炭黑字（logo 自身就是杏橙底炭黑字），
+     悬停提亮一档，禁用态压暗到宿主深色台面里 */
+  --handoff-bg: #ED945F;
+  --handoff-bg-hover: #F3A470;
+  --handoff-bg-pressed: #E0874C;
+  --handoff-bg-disabled: #4A3A2F;
+  --handoff-text: #242320;
+  --handoff-text-disabled: #8C7565;
+
+  /* ---------- 深色 · 状态 ---------- */
+  --attention-bg: #2B2418;
+  --attention-text: #F1B85C;
+  --attention-badge-bg: #E9A23B;
+  --attention-badge-text: #241B0A;
+  --reward-text: #F1B85C;
+  --success-bg: #1B2F23;
+  --success-text: #84DBA2;
+  --danger-bg: #361D1A;
+  --danger-text: #F49C90;
+  --neutral-badge-bg: #322E29;
+  --neutral-badge-text: #CFC8BA;
+  --strong-badge-bg: #35312C;
+  --strong-badge-text: #F4F0E7;
+
+  --overlay: rgba(0, 0, 0, 0.62);
+
+  --focus-ring: #F0A272;
+
+  /* ---------- 深色 · 号码 ---------- */
+  --ball-red-fill: #D93A32;      /* 白字 4.56:1 */
+  --ball-blue-fill: #446CE0;     /* 白字 4.70:1 */
+  --ball-on-fill: #FFFFFF;
+  --ball-muted-fill: #322E29;
+  --ball-muted-text: #CFC8BA;
+  --ball-red-text: #F59E95;
+  --ball-blue-text: #9DB8FF;
+  --type-red-bg: #3A201D;
+  --type-blue-bg: #1D2740;
+
+  /* ---------- 深色 · 热力（0 档 = 卡片上的凹陷，色阶越深越亮） ---------- */
+  --heat-0: #262320;
+  --heat-1: #1C3326;
+  --heat-2: #215038;
+  --heat-3: #2C7A4C;
+  --heat-4: #46C17A;
+  --heat-ring: #F4F0E7;
+  --heat-on-hi: #101010;
+
+  /* 深色不用投影（等于看不见），层级改由 1px 内外环 + 台面明度差承担 */
+  --elev-1: 0 0 0 1px rgba(250, 247, 240, 0.06);
+  --elev-2: 0 0 0 1px rgba(250, 247, 240, 0.10);
+  --elev-3: 0 0 0 1px rgba(250, 247, 240, 0.14), 0 16px 48px rgba(0, 0, 0, 0.5);
+}

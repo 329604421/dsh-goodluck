@@ -1,0 +1,6 @@
+# 好运夹 goodluck+ —— Host 半边：本地数据、HTTP 路由、Agent 工具、技能与每日任务。
+# Client 半边由 package.json 的 dsh.client 自动扫描，不需要在此插入。
+- insert:
+    - id: goodluck
+      name: dsh-goodluck
+      config: {}

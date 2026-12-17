@@ -1,0 +1,67 @@
+{
+  "name": "dsh-goodluck",
+  "version": "0.1.0",
+  "description": "好运夹 goodluck+：DSH 里纯本地的双色球 / 大乐透购彩台账——拍照识别、开奖同步与号码推荐都通过新建会话交给 Agent，数据只存本机。",
+  "type": "module",
+  "license": "MIT",
+  "author": "329604421",
+  "keywords": [
+    "dsh-plugin",
+    "dsh",
+    "deepseek-harness",
+    "lottery",
+    "ledger",
+    "local-first",
+    "ocr"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/329604421/dsh-goodluck.git"
+  },
+  "homepage": "https://github.com/329604421/dsh-goodluck#readme",
+  "bugs": {
+    "url": "https://github.com/329604421/dsh-goodluck/issues"
+  },
+  "main": "./lib/host.js",
+  "exports": {
+    ".": "./lib/host.js",
+    "./client": "./lib/client.js",
+    "./icon": "./icon.svg",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "client",
+    "shared",
+    "skills",
+    "locale",
+    "docs/DETAIL.md",
+    "docs/public-draws.json",
+    "icon.svg",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org"
+  },
+  "scripts": {
+    "build": "node scripts/build-client.mjs",
+    "check": "node --check lib/host.js && node --check lib/service.js && node --check lib/store.js && node --check lib/api.js && node --check lib/tools.js && node --check lib/skills.js && node --check shared/core.js && node --check client/app.js",
+    "verify": "npm run check && node scripts/check-issue-calendar.mjs && node scripts/check-contract.mjs && node scripts/check-host.mjs && node scripts/smoke.mjs"
+  },
+  "engines": {
+    "node": ">=22.19"
+  }
+}

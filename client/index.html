@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>好运夹 goodluck+ · DSH 插件版前端原型</title>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+
+<!-- ===================== 顶部：字标 + 四分段 + 右侧工具 ===================== -->
+<header class="topbar">
+  <div class="topbar__brand">
+    <!-- 横版字标：全小写单行 + 独立绘制的圆角加号（goodluck-logo-design.md）。
+         这里只放字标，不再放杏橙方图标 —— 图标已经在左侧主导航里了。 -->
+    <span class="wordmark" aria-label="goodluck+">
+      <span class="wordmark__t">goodluck</span><span class="wordmark__plus" aria-hidden="true"></span>
+    </span>
+    <span class="topbar__cn">好运夹</span>
+  </div>
+
+  <nav class="seg" id="viewTabs" role="tablist" aria-label="视图切换">
+    <button class="seg__item is-on" id="tab-overview" role="tab" aria-selected="true" aria-controls="view-overview" tabindex="0" data-view="overview">概览</button>
+    <button class="seg__item" id="tab-intake" role="tab" aria-selected="false" aria-controls="view-intake" tabindex="-1" data-view="intake">录入</button>
+    <button class="seg__item" id="tab-ledger" role="tab" aria-selected="false" aria-controls="view-ledger" tabindex="-1" data-view="ledger">台账</button>
+    <button class="seg__item" id="tab-recommend" role="tab" aria-selected="false" aria-controls="view-recommend" tabindex="-1" data-view="recommend">推荐</button>
+  </nav>
+
+  <div class="topbar__tools">
+    <button class="localchip" id="localChip" title="数据全部保存在本机，不联网、不上传">
+      <i class="localchip__dot"></i>本地数据
+    </button>
+    <button class="iconbtn" id="themeBtn" title="切换深浅色" aria-label="切换深浅色" aria-pressed="false">
+      <!-- 浅色显示太阳、深色显示月亮（由 tokens/app.css 按 data-theme 切换） -->
+      <svg viewBox="0 0 24 24" class="ico iconbtn__sun" aria-hidden="true"><path d="M12 3v2m0 14v2M3 12h2m14 0h2M5.6 5.6l1.4 1.4m10 10 1.4 1.4M5.6 18.4 7 17m10-10 1.4-1.4"/><circle cx="12" cy="12" r="4"/></svg>
+      <svg viewBox="0 0 24 24" class="ico iconbtn__moon" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg>
+    </button>
+    <button class="iconbtn" id="settingsBtn" title="设置" aria-label="设置">
+      <svg viewBox="0 0 24 24" class="ico"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.08a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h.08a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.08a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+    </button>
+  </div>
+</header>
+
+<!-- ===================== 主体 ===================== -->
+<main class="page" id="page">
+
+  <!-- ───────────── 概览 ───────────── -->
+  <!-- 概览只回答四个问题，不放日历与明细（那两样在「台账」页集中呈现）：
+       ① 最近的这一期有没有买到？ ② 最近有没有中奖？
+       ③ 累计中奖 / 花费多少？   ④ 信息同步情况如何（没拿到要能手动触发） -->
+  <section class="view is-on" id="view-overview" role="tabpanel" aria-labelledby="tab-overview" tabindex="-1">
+    <div class="stack">
+
+      <!-- ① 本期：两个彩种并排，各自回答"这一期我买了吗" -->
+      <div class="nextgrid" id="nextGrid"></div>
+
+      <!-- ② 最近中奖：待兑奖 hero（要动手的）+ 最近几期开奖结果（只是知情） -->
+      <div id="heroSlot"></div>
+      <div class="card" id="recentCard"></div>
+
+      <!-- ③ 累计：花了多少 / 中了多少 / 净收益 -->
+      <div class="card" id="totalsCard"></div>
+
+      <!-- ④ 同步：没拿到开奖结果的期要能一眼看见并手动触发 -->
+      <div class="card" id="syncCard"></div>
+    </div>
+  </section>
+
+  <!-- ───────────── 录入 ───────────── -->
+  <!-- 录入页的主路径是「拍照识别」：整块照片模块置顶（含识别结果草稿区），
+       手工选号降为下面的次要区块（可折叠）。AI 只生成草稿，不直接写台账。 -->
+  <section class="view" id="view-intake" role="tabpanel" aria-labelledby="tab-intake" tabindex="-1">
+    <div class="stack">
+
+      <!-- ① 拍照识别（主路径） -->
+      <div class="card photo" id="photoCard">
+        <div class="photo__main">
+          <span class="photo__ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" class="ico"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg>
+          </span>
+          <div class="photo__text">
+            <div class="photo__title-row">
+              <h2 class="sec-title">拍照识别录入</h2>
+              <span class="badge badge--accent">推荐</span>
+            </div>
+            <p class="photo__desc">把彩票照片交给 AI 识别，识别结果会变成草稿回到这一页，核对无误再存档。AI 不会直接写台账，也不会自动发送任何内容。</p>
+            <ol class="photo__steps">
+              <li><span class="photo__step-n">1</span>点右侧按钮</li>
+              <li><span class="photo__step-n">2</span>把照片拖进新会话</li>
+              <li><span class="photo__step-n">3</span>回车发送</li>
+              <li><span class="photo__step-n">4</span>回到这里核对</li>
+            </ol>
+          </div>
+          <div class="photo__cta">
+            <button class="btn btn--handoff btn--lg" data-handoff="intake" title="新建 DSH 会话并预填 /lottery-intake（不自动发送）">
+              <svg viewBox="0 0 24 24" class="ico ico--btn" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg>
+              拍照识别
+            </button>
+            <span class="photo__hint">新会话 · 预填 <code>/lottery-intake</code> · 不自动发送</span>
+          </div>
+        </div>
+
+        <!-- 识别结果（AI 草稿）：有草稿时逐条列出，可采用核对 / 丢弃；没有时说明下一步 -->
+        <div class="photo__drafts" id="draftBanner"></div>
+      </div>
+
+      <!-- ② 手工录入（次要，可折叠） -->
+      <div class="manual" id="manualWrap">
+        <div class="manual__head">
+          <h2 class="sec-title">手工录入</h2>
+          <span class="manual__sub">没有照片时用：填票面 → 右侧选号 → 保存</span>
+          <span class="card__head-flex"></span>
+          <button class="btn btn--ghost btn--sm" id="manualToggle" aria-expanded="false" aria-controls="manualBody">
+            <svg viewBox="0 0 24 24" class="ico ico--btn" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>展开
+          </button>
+        </div>
+
+        <div class="intake" id="manualBody">
+        <!-- 左：票面信息（主信息：期号/开奖日 + 注列表 + 合计 + 保存） -->
+        <div class="card intake__ticket">
+          <div class="card__head">
+            <h2 class="sec-title">票面信息</h2>
+            <span class="card__head-flex"></span>
+            <span class="src-tag" id="srcTag">手工录入</span>
+          </div>
+
+          <div class="field-row">
+            <label class="field">
+              <span class="field__lab">期号</span>
+              <input class="input" id="fPeriod" inputmode="numeric" maxlength="7" placeholder="7 位数字，失焦自动补齐">
+              <span class="field__hint" id="periodHint"></span>
+            </label>
+            <label class="field">
+              <span class="field__lab">开奖日</span>
+              <input class="input" id="fDrawDate" type="date">
+              <span class="field__hint" id="drawDateHint"></span>
+            </label>
+          </div>
+
+          <div class="betlist__head">
+            <span class="sec-sub">注列表</span>
+            <span class="betlist__count" id="betCount"></span>
+          </div>
+          <div class="betlist" id="betList"></div>
+
+          <div class="ticket__sum" id="ticketSum"></div>
+
+          <div class="ticket__actions">
+            <button class="btn btn--ghost" id="intakeClear">
+              <svg viewBox="0 0 24 24" class="ico ico--btn" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9 9l6 6m0-6l-6 6"/></svg>
+              清空
+            </button>
+            <button class="btn btn--primary" id="intakeSave">
+              <svg viewBox="0 0 24 24" class="ico ico--btn" aria-hidden="true"><path d="M5 4h11l3 3v13H5z"/><path d="M8 4v5h7V4M8 15h8"/></svg>
+              保存
+            </button>
+          </div>
+        </div>
+        <!-- 右：选号（软键盘：点球即写入左侧激活注；号码槽显示当前注选了什么） -->
+        <div class="card intake__pick">
+          <div class="card__head">
+            <h2 class="sec-title">选号</h2>
+            <span class="card__head-flex"></span>
+            <div class="seg seg--sm" id="intakeType" role="group" aria-label="彩种">
+              <button class="seg__item is-on" data-type="ssq">双色球</button>
+              <button class="seg__item" data-type="dlt">大乐透</button>
+            </div>
+          </div>
+
+          <!-- 号码显示区：当前注状态 + 整注操作（机选 / 清空） + 号码槽，同在一个浅底框里 -->
+          <div class="slotsbox">
+            <div class="slotsbox__top">
+              <span class="pick__state" id="pickCtx" hidden></span>
+              <button type="button" class="btn btn--ghost btn--sm" id="quickRandom" title="按当前彩种规则随机机选一整注（覆盖当前选号盘；还没有注时会自动新建一注）"><svg viewBox="0 0 24 24" class="ico ico--btn" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><circle cx="9" cy="9" r="1.1" fill="currentColor" stroke="none"/><circle cx="15" cy="15" r="1.1" fill="currentColor" stroke="none"/><circle cx="15" cy="9" r="1.1" fill="currentColor" stroke="none"/><circle cx="9" cy="15" r="1.1" fill="currentColor" stroke="none"/></svg>机选一注</button>
+              <button type="button" class="btn btn--ghost btn--sm" id="quickClearPick" title="清空当前选号盘的号码（不会删掉这一注）"><svg viewBox="0 0 24 24" class="ico ico--btn" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9 9l6 6m0-6l-6 6"/></svg>清空选号</button>
+            </div>
+            <div class="slots" id="pickPreview" aria-live="polite"></div>
+          </div>
+
+          <div class="pick__group">
+            <div class="pick__group-head">
+              <span class="pick__label" id="redLabel">红球</span>
+              <span class="pick__count" id="redCount">0 / 6</span>
+              <span class="pick__flex"></span>
+              <span class="pick__range" id="redRange">01–33</span>
+            </div>
+            <div class="ballgrid" id="redGrid"></div>
+          </div>
+
+          <div class="pick__group">
+            <div class="pick__group-head">
+              <span class="pick__label" id="blueLabel">蓝球</span>
+              <span class="pick__count" id="blueCount">0 / 1</span>
+              <span class="pick__flex"></span>
+              <span class="pick__range" id="blueRange">01–16</span>
+            </div>
+            <div class="ballgrid ballgrid--blue" id="blueGrid"></div>
+          </div>
+
+        </div>
+
+        </div><!-- /.intake -->
+      </div><!-- /.manual -->
+    </div>
+  </section>
+
+  <!-- ───────────── 台账 ───────────── -->
+  <!-- 日历 + 明细都集中在这里：概览只回答"有没有 / 多少"，要看细节来这一页 -->
+  <section class="view" id="view-ledger" role="tabpanel" aria-labelledby="tab-ledger" tabindex="-1">
+    <div class="stack">
+
+      <!-- 热点日历：54 周 × 6 行横滚（方案 §8.2） -->
+      <div class="card heat" id="heatCard">
+        <div class="heat__head">
+          <div class="heat__head-left">
+            <h2 class="sec-title">购彩日历</h2>
+            <span class="heat__sub" id="heatSub">54 周 · 6 行 · 周五不开奖</span>
+          </div>
+          <div class="heat__head-right">
+            <!-- 左右翻页：滚轮不再劫持页面纵向滚动，鼠标用户靠这三个入口横向移动 -->
+            <div class="heat__nav" role="group" aria-label="日历翻页">
+              <button class="heat__nav-b" id="heatPrev" aria-label="向前翻一周">
+                <svg viewBox="0 0 24 24" class="ico ico--sm"><path d="M15 6l-6 6 6 6"/></svg>
+              </button>
+              <button class="heat__nav-b" id="heatNext" aria-label="向后翻一周">
+                <svg viewBox="0 0 24 24" class="ico ico--sm"><path d="M9 6l6 6-6 6"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="heat__body">
+          <div class="heat__axis" id="heatAxis"></div>
+          <div class="heat__right">
+            <div class="heat__scroll" id="heatScroll" tabindex="0" role="group" aria-label="购彩日历，可横向滚动，方向键移动选中格，Enter 打开票据，Esc 清除选中">
+              <div class="heat__inner">
+                <div class="heat__ruler" id="heatRuler" aria-hidden="true"></div>
+                <div class="heat__grid" id="heatGrid" role="grid" aria-label="购彩日历"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="heat__legend">
+          <span class="legend__lab">少</span>
+          <span class="legend__scale" id="legendScale"></span>
+          <span class="legend__lab">多</span>
+          <span class="legend__flex"></span>
+          <span class="legend__note" id="legendNote"></span>
+          <button class="btn btn--ghost btn--sm" id="backToday">
+            <svg viewBox="0 0 24 24" class="ico ico--btn" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4m8-4v4M12 12.5v3m0 0a1.5 1.5 0 1 1-1.5 1.5"/></svg>
+            回到今天
+          </button>
+        </div>
+
+        <!-- 选中明细条（不弹窗：桌面用"选中条"比弹层更轻） -->
+        <div class="heat__detail" id="heatDetail"></div>
+      </div>
+
+      <!-- 明细表 -->
+      <div class="card">
+        <div class="card__head">
+          <h2 class="sec-title">购彩明细</h2>
+          <span class="card__head-sub" id="ledgerHint"></span>
+          <span class="card__head-flex"></span>
+          <div class="seg seg--sm" id="ledgerType" role="group" aria-label="彩种筛选">
+            <button class="seg__item is-on" data-type="">全部</button>
+            <button class="seg__item" data-type="ssq">双色球</button>
+            <button class="seg__item" data-type="dlt">大乐透</button>
+          </div>
+        </div>
+        <div class="chips" id="ledgerStatus" role="group" aria-label="状态筛选"></div>
+        <div id="ledgerTable"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────── 推荐 ───────────── -->
+  <section class="view" id="view-recommend" role="tabpanel" aria-labelledby="tab-recommend" tabindex="-1">
+    <div class="stack">
+      <div class="card rec-head" id="recHead"></div>
+      <div class="rec-grid" id="recGrid"></div>
+      <p class="disclaimer" id="recDisclaimer"></p>
+    </div>
+  </section>
+
+  <!-- ───────────── 设置 ───────────── -->
+  <!-- 设置不是 tab（由顶栏齿轮进入），所以不挂 role=tabpanel -->
+  <section class="view" id="view-settings" aria-label="设置" tabindex="-1">
+    <div class="stack" id="settingsBody"></div>
+  </section>
+
+</main>
+
+<!-- ===================== 抽屉 / 弹层（portal 到 body） ===================== -->
+<div class="mask" id="mask" hidden></div>
+<aside class="drawer" id="drawer" hidden role="dialog" aria-modal="true" aria-labelledby="drawerTitle"></aside>
+<div class="modal" id="modal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle"></div>
+<div class="toast" id="toast" hidden role="status" aria-live="polite"></div>
+
+<script src="core.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

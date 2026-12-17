@@ -1,0 +1,8 @@
+{
+  "meta": {
+    "title": "goodluck+",
+    "description": "A local-only lottery ledger: photo intake, draw sync, and number suggestions all run inside a fresh session with the Agent. Your data never leaves this machine.",
+    "detail": "docs/DETAIL.md"
+  },
+  "title": "goodluck+"
+}

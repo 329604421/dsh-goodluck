@@ -1,0 +1,2318 @@
+{
+  "version": 1,
+  "kind": "goodluck-public-draws",
+  "exportedAt": "2026-12-17T07:26:51.820Z",
+  "note": "已同步的公开开奖结果，仅含开奖信息（不含任何个人购彩或用户数据）。插件「设置 → 数据 → 从文件导入」可直接载入。",
+  "draws": [
+    {
+      "lotteryType": "dlt",
+      "period": "2026063",
+      "drawDate": "2026-06-08",
+      "redBalls": [
+        "03",
+        "15",
+        "20",
+        "29",
+        "31"
+      ],
+      "blueBalls": [
+        "01",
+        "12"
+      ],
+      "prizePoolCent": 0,
+      "poolBeforeCent": 0,
+      "sourceTitle": "",
+      "sourceUrl": "http://www.zhcw.com/c/2026-06-09/921327.shtml",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026083",
+      "drawDate": "2026-07-21",
+      "redBalls": [
+        "07",
+        "14",
+        "15",
+        "23",
+        "28",
+        "33"
+      ],
+      "blueBalls": [
+        "03"
+      ],
+      "prizePoolCent": 48080277900,
+      "poolBeforeCent": 0,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.sxlotto.com.cn/cz/ssq/kjxq2/?kjissue=2026083",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026090",
+      "drawDate": "2026-08-10",
+      "redBalls": [
+        "09",
+        "14",
+        "17",
+        "19",
+        "24"
+      ],
+      "blueBalls": [
+        "02",
+        "09"
+      ],
+      "prizePoolCent": 79400000000,
+      "poolBeforeCent": 0,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.gdlottery.cn/f_html/kjgg/P085_26090.html",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026092",
+      "drawDate": "2026-08-11",
+      "redBalls": [
+        "09",
+        "11",
+        "12",
+        "25",
+        "30",
+        "33"
+      ],
+      "blueBalls": [
+        "11"
+      ],
+      "prizePoolCent": 57162353200,
+      "poolBeforeCent": 48080277900,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.sxlotto.com.cn/cz/ssq/kjxq2/?kjissue=2026092",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026091",
+      "drawDate": "2026-08-12",
+      "redBalls": [
+        "03",
+        "04",
+        "07",
+        "12",
+        "32"
+      ],
+      "blueBalls": [
+        "01",
+        "02"
+      ],
+      "prizePoolCent": 0,
+      "poolBeforeCent": 79400000000,
+      "sourceTitle": "",
+      "sourceUrl": "",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026093",
+      "drawDate": "2026-08-13",
+      "redBalls": [
+        "05",
+        "08",
+        "15",
+        "20",
+        "21",
+        "24"
+      ],
+      "blueBalls": [
+        "09"
+      ],
+      "prizePoolCent": 56641528400,
+      "poolBeforeCent": 57162353200,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.sxlotto.com.cn/cz/ssq/kjxq2/?kjissue=2026093",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026092",
+      "drawDate": "2026-08-15",
+      "redBalls": [
+        "12",
+        "16",
+        "19",
+        "29",
+        "33"
+      ],
+      "blueBalls": [
+        "07",
+        "09"
+      ],
+      "prizePoolCent": 82200000000,
+      "poolBeforeCent": 79400000000,
+      "sourceTitle": "",
+      "sourceUrl": "http://www.zhcw.com/h5/c/2026-08-16/926256.shtml",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026094",
+      "drawDate": "2026-08-16",
+      "redBalls": [
+        "06",
+        "13",
+        "15",
+        "17",
+        "24",
+        "25"
+      ],
+      "blueBalls": [
+        "01"
+      ],
+      "prizePoolCent": 61624221900,
+      "poolBeforeCent": 56641528400,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.sxlotto.com.cn/cz/ssq/kjxq2/?kjissue=2026094",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026093",
+      "drawDate": "2026-08-17",
+      "redBalls": [
+        "08",
+        "10",
+        "22",
+        "26",
+        "29"
+      ],
+      "blueBalls": [
+        "03",
+        "10"
+      ],
+      "prizePoolCent": 0,
+      "poolBeforeCent": 82200000000,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.js-lottery.com/cms/post-147719.html",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026095",
+      "drawDate": "2026-08-18",
+      "redBalls": [
+        "04",
+        "06",
+        "14",
+        "21",
+        "22",
+        "33"
+      ],
+      "blueBalls": [
+        "16"
+      ],
+      "prizePoolCent": 65413539500,
+      "poolBeforeCent": 61624221900,
+      "sourceTitle": "",
+      "sourceUrl": "http://www.lottost.cn/xxgk/ygkj/ssq/kjxq/?qh=2025011",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026094",
+      "drawDate": "2026-08-19",
+      "redBalls": [
+        "05",
+        "14",
+        "15",
+        "17",
+        "33"
+      ],
+      "blueBalls": [
+        "01",
+        "07"
+      ],
+      "prizePoolCent": 79500000000,
+      "poolBeforeCent": 82200000000,
+      "sourceTitle": "",
+      "sourceUrl": "http://www.zhcw.com/c/2026-08-20/926598.shtml",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026096",
+      "drawDate": "2026-08-20",
+      "redBalls": [
+        "01",
+        "04",
+        "16",
+        "22",
+        "26",
+        "31"
+      ],
+      "blueBalls": [
+        "04"
+      ],
+      "prizePoolCent": 65413539500,
+      "poolBeforeCent": 65413539500,
+      "sourceTitle": "",
+      "sourceUrl": "https://m.fjcp.cn/kjgg.php?type=ssq&term=2025094",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026095",
+      "drawDate": "2026-08-22",
+      "redBalls": [
+        "04",
+        "06",
+        "08",
+        "10",
+        "14"
+      ],
+      "blueBalls": [
+        "04",
+        "05"
+      ],
+      "prizePoolCent": 80100000000,
+      "poolBeforeCent": 79500000000,
+      "sourceTitle": "",
+      "sourceUrl": "https://m.weibo.cn/detail/5334829924354548",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026097",
+      "drawDate": "2026-08-23",
+      "redBalls": [
+        "05",
+        "16",
+        "24",
+        "26",
+        "29",
+        "30"
+      ],
+      "blueBalls": [
+        "02"
+      ],
+      "prizePoolCent": 71023805700,
+      "poolBeforeCent": 65413539500,
+      "sourceTitle": "",
+      "sourceUrl": "https://m.fjcp.cn/kjgg.php?type=ssq&term=2024129",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026096",
+      "drawDate": "2026-08-24",
+      "redBalls": [
+        "08",
+        "09",
+        "10",
+        "11",
+        "25"
+      ],
+      "blueBalls": [
+        "04",
+        "12"
+      ],
+      "prizePoolCent": 76000000000,
+      "poolBeforeCent": 80100000000,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.shsportslottery.com/dlt/kjgg.html",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026098",
+      "drawDate": "2026-08-25",
+      "redBalls": [
+        "08",
+        "16",
+        "18",
+        "22",
+        "25",
+        "26"
+      ],
+      "blueBalls": [
+        "07"
+      ],
+      "prizePoolCent": 71116978600,
+      "poolBeforeCent": 71023805700,
+      "sourceTitle": "",
+      "sourceUrl": "https://m.fjcp.cn/kjgg.php?type=ssq&term=2025108",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026097",
+      "drawDate": "2026-08-26",
+      "redBalls": [
+        "03",
+        "10",
+        "12",
+        "20",
+        "25"
+      ],
+      "blueBalls": [
+        "01",
+        "09"
+      ],
+      "prizePoolCent": 76200000000,
+      "poolBeforeCent": 76000000000,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.shsportslottery.com/dlt/kjgg.html",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026099",
+      "drawDate": "2026-08-27",
+      "redBalls": [
+        "01",
+        "12",
+        "14",
+        "18",
+        "30",
+        "31"
+      ],
+      "blueBalls": [
+        "02"
+      ],
+      "prizePoolCent": 77645243800,
+      "poolBeforeCent": 71116978600,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.cwl.gov.cn/c/2026/08/27/665350.shtml",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026098",
+      "drawDate": "2026-08-29",
+      "redBalls": [
+        "07",
+        "09",
+        "18",
+        "19",
+        "21"
+      ],
+      "blueBalls": [
+        "02",
+        "09"
+      ],
+      "prizePoolCent": 76200000000,
+      "poolBeforeCent": 76200000000,
+      "sourceTitle": "",
+      "sourceUrl": "https://m.lottery.gov.cn/",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026100",
+      "drawDate": "2026-08-30",
+      "redBalls": [
+        "03",
+        "04",
+        "09",
+        "13",
+        "22",
+        "31"
+      ],
+      "blueBalls": [
+        "04"
+      ],
+      "prizePoolCent": 74339501000,
+      "poolBeforeCent": 77645243800,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.cwl.gov.cn/c/2026/08/30/665469.shtml",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026099",
+      "drawDate": "2026-08-31",
+      "redBalls": [
+        "02",
+        "17",
+        "20",
+        "29",
+        "33"
+      ],
+      "blueBalls": [
+        "08",
+        "09"
+      ],
+      "prizePoolCent": 72800000000,
+      "poolBeforeCent": 76200000000,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.lottery.gov.cn/zst/dlt/?theme=dark",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026101",
+      "drawDate": "2026-09-01",
+      "redBalls": [
+        "05",
+        "06",
+        "08",
+        "09",
+        "24",
+        "25"
+      ],
+      "blueBalls": [
+        "12"
+      ],
+      "prizePoolCent": 76609609000,
+      "poolBeforeCent": 74339501000,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.cwl.gov.cn/c/2026/09/01/665683.shtml",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026100",
+      "drawDate": "2026-09-02",
+      "redBalls": [
+        "02",
+        "06",
+        "11",
+        "15",
+        "31"
+      ],
+      "blueBalls": [
+        "07",
+        "08"
+      ],
+      "prizePoolCent": 72800000000,
+      "poolBeforeCent": 72800000000,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.lottery.gov.cn/zst/dlt/?eqid=c71dbfd600000a3b00000004647214e8&theme=dark",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026102",
+      "drawDate": "2026-09-03",
+      "redBalls": [
+        "03",
+        "04",
+        "10",
+        "13",
+        "16",
+        "25"
+      ],
+      "blueBalls": [
+        "09"
+      ],
+      "prizePoolCent": 78224496800,
+      "poolBeforeCent": 76609609000,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.cwl.gov.cn/c/2026/09/03/665897.shtml",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026101",
+      "drawDate": "2026-09-05",
+      "redBalls": [
+        "09",
+        "11",
+        "18",
+        "26",
+        "33"
+      ],
+      "blueBalls": [
+        "09",
+        "11"
+      ],
+      "prizePoolCent": 69200000000,
+      "poolBeforeCent": 72800000000,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.lottery.gov.cn/zst/dlt/?eqid=eecd03dc000bcedc000000046475601c",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026103",
+      "drawDate": "2026-09-06",
+      "redBalls": [
+        "04",
+        "11",
+        "20",
+        "27",
+        "28",
+        "30"
+      ],
+      "blueBalls": [
+        "15"
+      ],
+      "prizePoolCent": 80525972300,
+      "poolBeforeCent": 78224496800,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.cwl.gov.cn/c/2026/09/06/666116.shtml",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026102",
+      "drawDate": "2026-09-07",
+      "redBalls": [
+        "01",
+        "03",
+        "07",
+        "27",
+        "28"
+      ],
+      "blueBalls": [
+        "06",
+        "07"
+      ],
+      "prizePoolCent": 72500000000,
+      "poolBeforeCent": 69200000000,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.lottery.gov.cn/zst/dlt/?eq",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026104",
+      "drawDate": "2026-09-08",
+      "redBalls": [
+        "11",
+        "12",
+        "13",
+        "19",
+        "20",
+        "31"
+      ],
+      "blueBalls": [
+        "03"
+      ],
+      "prizePoolCent": 79855703500,
+      "poolBeforeCent": 80525972300,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.cwl.gov.cn/c/2026/09/08/666330.shtml",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026103",
+      "drawDate": "2026-09-09",
+      "redBalls": [
+        "03",
+        "16",
+        "17",
+        "32",
+        "35"
+      ],
+      "blueBalls": [
+        "02",
+        "12"
+      ],
+      "prizePoolCent": 76300000000,
+      "poolBeforeCent": 72500000000,
+      "sourceTitle": "",
+      "sourceUrl": "http://sports.sina.com.cn/l/2026-09-09/doc-inirfytk8852830.shtml",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026105",
+      "drawDate": "2026-09-10",
+      "redBalls": [
+        "02",
+        "04",
+        "13",
+        "14",
+        "15",
+        "30"
+      ],
+      "blueBalls": [
+        "08"
+      ],
+      "prizePoolCent": 83300746900,
+      "poolBeforeCent": 79855703500,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.cwl.gov.cn/c/2026/09/10/666544.shtml",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026104",
+      "drawDate": "2026-09-12",
+      "redBalls": [
+        "01",
+        "06",
+        "14",
+        "15",
+        "26"
+      ],
+      "blueBalls": [
+        "08",
+        "09"
+      ],
+      "prizePoolCent": 76800000000,
+      "poolBeforeCent": 76300000000,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.sporttery.cn/digitallottery/index.html",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026106",
+      "drawDate": "2026-09-13",
+      "redBalls": [
+        "06",
+        "11",
+        "13",
+        "14",
+        "22",
+        "30"
+      ],
+      "blueBalls": [
+        "14"
+      ],
+      "prizePoolCent": 85649719600,
+      "poolBeforeCent": 83300746900,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.cwl.gov.cn/c/2026/09/13/666663.shtml",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026105",
+      "drawDate": "2026-09-14",
+      "redBalls": [
+        "10",
+        "14",
+        "30",
+        "33",
+        "34"
+      ],
+      "blueBalls": [
+        "09",
+        "12"
+      ],
+      "prizePoolCent": 79700000000,
+      "poolBeforeCent": 76800000000,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.lottery.gov.cn/zst/dlt/?eq",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026107",
+      "drawDate": "2026-09-15",
+      "redBalls": [
+        "01",
+        "05",
+        "09",
+        "17",
+        "24",
+        "33"
+      ],
+      "blueBalls": [
+        "04"
+      ],
+      "prizePoolCent": 0,
+      "poolBeforeCent": 85649719600,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.cwl.gov.cn/c/2026/09/15/666977.shtml",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026106",
+      "drawDate": "2026-09-16",
+      "redBalls": [
+        "14",
+        "17",
+        "21",
+        "25",
+        "28"
+      ],
+      "blueBalls": [
+        "04",
+        "06"
+      ],
+      "prizePoolCent": 82600000000,
+      "poolBeforeCent": 79700000000,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.lottery.gov.cn/zst/dlt/?eq",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026108",
+      "drawDate": "2026-09-17",
+      "redBalls": [
+        "06",
+        "11",
+        "13",
+        "14",
+        "20",
+        "28"
+      ],
+      "blueBalls": [
+        "16"
+      ],
+      "prizePoolCent": 91724364700,
+      "poolBeforeCent": 85649719600,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.cwl.gov.cn/c/2026/09/17/667791.shtml",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026107",
+      "drawDate": "2026-09-19",
+      "redBalls": [
+        "02",
+        "05",
+        "07",
+        "14",
+        "22"
+      ],
+      "blueBalls": [
+        "04",
+        "10"
+      ],
+      "prizePoolCent": 91724364700,
+      "poolBeforeCent": 82600000000,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.lottery.gov.cn/?m=0&src=http%3A%2F%2Fshop.sports.cn%2Flottery%2Fchart.jsp%3F188-188_HqJEluoxun.jsp",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026109",
+      "drawDate": "2026-09-20",
+      "redBalls": [
+        "09",
+        "12",
+        "15",
+        "26",
+        "30",
+        "33"
+      ],
+      "blueBalls": [
+        "06"
+      ],
+      "prizePoolCent": 93635346500,
+      "poolBeforeCent": 91724364700,
+      "sourceTitle": "",
+      "sourceUrl": "https://m.zhcw.com/kaijiang/",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026108",
+      "drawDate": "2026-09-21",
+      "redBalls": [
+        "01",
+        "05",
+        "07",
+        "21",
+        "35"
+      ],
+      "blueBalls": [
+        "01",
+        "04"
+      ],
+      "prizePoolCent": 84500000000,
+      "poolBeforeCent": 91724364700,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.lottery.gov.cn/zst/dlt/?eq",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026110",
+      "drawDate": "2026-09-22",
+      "redBalls": [
+        "02",
+        "05",
+        "16",
+        "19",
+        "26",
+        "32"
+      ],
+      "blueBalls": [
+        "14"
+      ],
+      "prizePoolCent": 93096782600,
+      "poolBeforeCent": 93635346500,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.yzfcw.com/game/ssqAnnounce",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026109",
+      "drawDate": "2026-09-23",
+      "redBalls": [
+        "12",
+        "14",
+        "16",
+        "27",
+        "34"
+      ],
+      "blueBalls": [
+        "04",
+        "08"
+      ],
+      "prizePoolCent": 87500000000,
+      "poolBeforeCent": 84500000000,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.lottery.gov.cn/kj/kjlb.html",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026111",
+      "drawDate": "2026-09-24",
+      "redBalls": [
+        "06",
+        "07",
+        "14",
+        "22",
+        "31",
+        "32"
+      ],
+      "blueBalls": [
+        "05"
+      ],
+      "prizePoolCent": 96603898400,
+      "poolBeforeCent": 93096782600,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.toutiao.com/w/1877223879418892/?upstream_biz=VolcEngine",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026110",
+      "drawDate": "2026-09-26",
+      "redBalls": [
+        "03",
+        "24",
+        "25",
+        "26",
+        "35"
+      ],
+      "blueBalls": [
+        "07",
+        "09"
+      ],
+      "prizePoolCent": 85300000000,
+      "poolBeforeCent": 87500000000,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.sporttery.cn/digitallottery/index.html",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026112",
+      "drawDate": "2026-09-27",
+      "redBalls": [
+        "01",
+        "04",
+        "11",
+        "12",
+        "17",
+        "29"
+      ],
+      "blueBalls": [
+        "11"
+      ],
+      "prizePoolCent": 0,
+      "poolBeforeCent": 96603898400,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.zhcw.com/mtlts/",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026111",
+      "drawDate": "2026-09-28",
+      "redBalls": [
+        "10",
+        "11",
+        "17",
+        "26",
+        "29"
+      ],
+      "blueBalls": [
+        "01",
+        "03"
+      ],
+      "prizePoolCent": 85300000000,
+      "poolBeforeCent": 85300000000,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.lottery.gov.cn/zst/dlt/?eq",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026113",
+      "drawDate": "2026-09-29",
+      "redBalls": [
+        "03",
+        "04",
+        "20",
+        "24",
+        "29",
+        "30"
+      ],
+      "blueBalls": [
+        "11"
+      ],
+      "prizePoolCent": 97340736400,
+      "poolBeforeCent": 96603898400,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.cwl.gov.cn/c/2026/09/29/668671.shtml",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026112",
+      "drawDate": "2026-09-30",
+      "redBalls": [
+        "01",
+        "03",
+        "05",
+        "10",
+        "22"
+      ],
+      "blueBalls": [
+        "03",
+        "09"
+      ],
+      "prizePoolCent": 79800000000,
+      "poolBeforeCent": 85300000000,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.lottery.gov.cn/zst/dlt/?eqid=deb4827b0000599b000000046487e3a6",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026113",
+      "drawDate": "2026-10-05",
+      "redBalls": [
+        "02",
+        "04",
+        "06",
+        "10",
+        "11"
+      ],
+      "blueBalls": [
+        "01",
+        "10"
+      ],
+      "prizePoolCent": 73300000000,
+      "poolBeforeCent": 79800000000,
+      "sourceTitle": "",
+      "sourceUrl": "https://open.500.com/iframe/kaijiang/dlt.php?expect=221132022-10-5",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026114",
+      "drawDate": "2026-10-06",
+      "redBalls": [
+        "07",
+        "18",
+        "23",
+        "24",
+        "29",
+        "31"
+      ],
+      "blueBalls": [
+        "10"
+      ],
+      "prizePoolCent": 94200000000,
+      "poolBeforeCent": 97340736400,
+      "sourceTitle": "",
+      "sourceUrl": "http://kaijiang.zhcw.com/zhcw/html/ssq/list.html",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026114",
+      "drawDate": "2026-10-07",
+      "redBalls": [
+        "08",
+        "12",
+        "15",
+        "29",
+        "30"
+      ],
+      "blueBalls": [
+        "09",
+        "12"
+      ],
+      "prizePoolCent": 74700000000,
+      "poolBeforeCent": 73300000000,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.lottery.gov.cn/zst/dlt/?eqid=a06034310016cb8900000002647c3727",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026115",
+      "drawDate": "2026-10-08",
+      "redBalls": [
+        "04",
+        "13",
+        "14",
+        "18",
+        "22",
+        "24"
+      ],
+      "blueBalls": [
+        "03"
+      ],
+      "prizePoolCent": 90940263100,
+      "poolBeforeCent": 94200000000,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.cwl.gov.cn/c/2026/10/08/669107.shtml",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026115",
+      "drawDate": "2026-10-10",
+      "redBalls": [
+        "12",
+        "20",
+        "32",
+        "33",
+        "35"
+      ],
+      "blueBalls": [
+        "06",
+        "07"
+      ],
+      "prizePoolCent": 73300000000,
+      "poolBeforeCent": 74700000000,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.lottery.gov.cn/zst/dlt/?eqid=ae6828430001808e000000026479b304",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026116",
+      "drawDate": "2026-10-11",
+      "redBalls": [
+        "10",
+        "19",
+        "24",
+        "27",
+        "28",
+        "33"
+      ],
+      "blueBalls": [
+        "12"
+      ],
+      "prizePoolCent": 93603121700,
+      "poolBeforeCent": 90940263100,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.cwl.gov.cn/c/2026/10/11/669426.shtml",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026116",
+      "drawDate": "2026-10-12",
+      "redBalls": [
+        "09",
+        "18",
+        "22",
+        "25",
+        "35"
+      ],
+      "blueBalls": [
+        "01",
+        "10"
+      ],
+      "prizePoolCent": 93603121700,
+      "poolBeforeCent": 73300000000,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.yntc8.cn/dlt/",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026117",
+      "drawDate": "2026-10-13",
+      "redBalls": [
+        "04",
+        "11",
+        "14",
+        "22",
+        "26",
+        "27"
+      ],
+      "blueBalls": [
+        "04"
+      ],
+      "prizePoolCent": 93162928100,
+      "poolBeforeCent": 93603121700,
+      "sourceTitle": "",
+      "sourceUrl": "http://www.lottost.cn/xxgk/ygkj/ssq/kjxq/?qh=2025012",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026117",
+      "drawDate": "2026-10-14",
+      "redBalls": [
+        "04",
+        "13",
+        "19",
+        "29",
+        "31"
+      ],
+      "blueBalls": [
+        "02",
+        "12"
+      ],
+      "prizePoolCent": 78000000000,
+      "poolBeforeCent": 93603121700,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.sporttery.cn/kj/kjlb.html?dlt",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026118",
+      "drawDate": "2026-10-15",
+      "redBalls": [
+        "05",
+        "21",
+        "22",
+        "23",
+        "28",
+        "31"
+      ],
+      "blueBalls": [
+        "14"
+      ],
+      "prizePoolCent": 95865570800,
+      "poolBeforeCent": 93162928100,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.cwl.gov.cn/c/2026/10/15/670054.shtml",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026118",
+      "drawDate": "2026-10-17",
+      "redBalls": [
+        "02",
+        "09",
+        "21",
+        "26",
+        "32"
+      ],
+      "blueBalls": [
+        "06",
+        "12"
+      ],
+      "prizePoolCent": 79600000000,
+      "poolBeforeCent": 78000000000,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.sporttery.cn/kj/kjlb.html?dlt",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026119",
+      "drawDate": "2026-10-18",
+      "redBalls": [
+        "12",
+        "22",
+        "23",
+        "25",
+        "27",
+        "30"
+      ],
+      "blueBalls": [
+        "04"
+      ],
+      "prizePoolCent": 102511273600,
+      "poolBeforeCent": 95865570800,
+      "sourceTitle": "",
+      "sourceUrl": "http://m.toutiao.com/group/7698008680607859263/?upstream_biz=VolcEngine",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026119",
+      "drawDate": "2026-10-19",
+      "redBalls": [
+        "03",
+        "06",
+        "20",
+        "24",
+        "32"
+      ],
+      "blueBalls": [
+        "04",
+        "07"
+      ],
+      "prizePoolCent": 82400000000,
+      "poolBeforeCent": 79600000000,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.fjtc.com.cn/node_309522.htm",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026120",
+      "drawDate": "2026-10-20",
+      "redBalls": [
+        "13",
+        "14",
+        "16",
+        "18",
+        "20",
+        "31"
+      ],
+      "blueBalls": [
+        "03"
+      ],
+      "prizePoolCent": 103536327500,
+      "poolBeforeCent": 102511273600,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.cwl.gov.cn/c/2026/10/20/670487.shtml",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026120",
+      "drawDate": "2026-10-21",
+      "redBalls": [
+        "01",
+        "06",
+        "10",
+        "15",
+        "32"
+      ],
+      "blueBalls": [
+        "03",
+        "04"
+      ],
+      "prizePoolCent": 103500000000,
+      "poolBeforeCent": 82400000000,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.toutiao.com/w/1879668906754071/?upstream_biz=VolcEngine",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026121",
+      "drawDate": "2026-10-22",
+      "redBalls": [
+        "02",
+        "07",
+        "20",
+        "24",
+        "26",
+        "30"
+      ],
+      "blueBalls": [
+        "02"
+      ],
+      "prizePoolCent": 105674112200,
+      "poolBeforeCent": 103536327500,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.cwl.gov.cn/c/2026/10/22/670801.shtml",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026121",
+      "drawDate": "2026-10-24",
+      "redBalls": [
+        "06",
+        "08",
+        "19",
+        "24",
+        "25"
+      ],
+      "blueBalls": [
+        "01",
+        "08"
+      ],
+      "prizePoolCent": 80400000000,
+      "poolBeforeCent": 103500000000,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.sporttery.cn/kj/kjlb.html?dlt",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026122",
+      "drawDate": "2026-10-25",
+      "redBalls": [
+        "01",
+        "02",
+        "04",
+        "17",
+        "19",
+        "30"
+      ],
+      "blueBalls": [
+        "09"
+      ],
+      "prizePoolCent": 105683777700,
+      "poolBeforeCent": 105674112200,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.cwl.gov.cn/c/2026/10/25/670920.shtml",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026122",
+      "drawDate": "2026-10-26",
+      "redBalls": [
+        "02",
+        "14",
+        "21",
+        "22",
+        "24"
+      ],
+      "blueBalls": [
+        "02",
+        "12"
+      ],
+      "prizePoolCent": 105700000000,
+      "poolBeforeCent": 80400000000,
+      "sourceTitle": "",
+      "sourceUrl": "http://sports.sina.com.cn/l/2026-10-26/doc-iniwqhxp5322015.shtml",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026123",
+      "drawDate": "2026-10-27",
+      "redBalls": [
+        "04",
+        "05",
+        "20",
+        "21",
+        "26",
+        "30"
+      ],
+      "blueBalls": [
+        "12"
+      ],
+      "prizePoolCent": 107924663000,
+      "poolBeforeCent": 105683777700,
+      "sourceTitle": "",
+      "sourceUrl": "https://m.fjcp.cn/kjgg.php?term=2025059&type=ssq",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026123",
+      "drawDate": "2026-10-28",
+      "redBalls": [
+        "13",
+        "18",
+        "19",
+        "20",
+        "28"
+      ],
+      "blueBalls": [
+        "09",
+        "11"
+      ],
+      "prizePoolCent": 73100000000,
+      "poolBeforeCent": 105700000000,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.lottery.gov.cn/kj/kjlb.html",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026124",
+      "drawDate": "2026-10-29",
+      "redBalls": [
+        "03",
+        "11",
+        "17",
+        "22",
+        "23",
+        "29"
+      ],
+      "blueBalls": [
+        "09"
+      ],
+      "prizePoolCent": 107569842700,
+      "poolBeforeCent": 107924663000,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.cwl.gov.cn/c/2026/10/29/671548.shtml",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026124",
+      "drawDate": "2026-10-31",
+      "redBalls": [
+        "12",
+        "14",
+        "18",
+        "22",
+        "27"
+      ],
+      "blueBalls": [
+        "01",
+        "09"
+      ],
+      "prizePoolCent": 75000000000,
+      "poolBeforeCent": 73100000000,
+      "sourceTitle": "",
+      "sourceUrl": "https://open.500.com/iframe/kaijiang/dlt.php?expect=&tt_font_size=m&theme=light",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026125",
+      "drawDate": "2026-11-01",
+      "redBalls": [
+        "04",
+        "06",
+        "10",
+        "15",
+        "26",
+        "27"
+      ],
+      "blueBalls": [
+        "11"
+      ],
+      "prizePoolCent": 104411772100,
+      "poolBeforeCent": 107569842700,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.cwl.gov.cn/ygkj/kjgg/",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026125",
+      "drawDate": "2026-11-02",
+      "redBalls": [
+        "02",
+        "04",
+        "05",
+        "06",
+        "09"
+      ],
+      "blueBalls": [
+        "02",
+        "03"
+      ],
+      "prizePoolCent": 75000000000,
+      "poolBeforeCent": 75000000000,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.sporttery.cn/digitallottery/index.html",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026126",
+      "drawDate": "2026-11-03",
+      "redBalls": [
+        "09",
+        "10",
+        "13",
+        "22",
+        "29",
+        "32"
+      ],
+      "blueBalls": [
+        "12"
+      ],
+      "prizePoolCent": 107432205000,
+      "poolBeforeCent": 104411772100,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.cwl.gov.cn/ygkj/kjgg/",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026126",
+      "drawDate": "2026-11-04",
+      "redBalls": [
+        "05",
+        "11",
+        "17",
+        "25",
+        "34"
+      ],
+      "blueBalls": [
+        "04",
+        "06"
+      ],
+      "prizePoolCent": 107400000000,
+      "poolBeforeCent": 75000000000,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.tjtc.org.cn/cjdlt/",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026127",
+      "drawDate": "2026-11-05",
+      "redBalls": [
+        "13",
+        "14",
+        "19",
+        "25",
+        "29",
+        "32"
+      ],
+      "blueBalls": [
+        "12"
+      ],
+      "prizePoolCent": 112973159400,
+      "poolBeforeCent": 107432205000,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.cwl.gov.cn/c/2026/11/05/672295.shtml",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026127",
+      "drawDate": "2026-11-07",
+      "redBalls": [
+        "05",
+        "06",
+        "17",
+        "18",
+        "27"
+      ],
+      "blueBalls": [
+        "03",
+        "12"
+      ],
+      "prizePoolCent": 112973159400,
+      "poolBeforeCent": 107400000000,
+      "sourceTitle": "",
+      "sourceUrl": "https://m.lottery.gov.cn/mltsz/index.html",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026128",
+      "drawDate": "2026-11-08",
+      "redBalls": [
+        "05",
+        "06",
+        "10",
+        "25",
+        "27",
+        "30"
+      ],
+      "blueBalls": [
+        "11"
+      ],
+      "prizePoolCent": 117438512700,
+      "poolBeforeCent": 112973159400,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.cwl.gov.cn/html5/ygkj/wqkjgg/qlc/",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026128",
+      "drawDate": "2026-11-09",
+      "redBalls": [
+        "03",
+        "13",
+        "20",
+        "25",
+        "34"
+      ],
+      "blueBalls": [
+        "09",
+        "12"
+      ],
+      "prizePoolCent": 75800000000,
+      "poolBeforeCent": 112973159400,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.lottery.gov.cn/zst/dlt/",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026129",
+      "drawDate": "2026-11-10",
+      "redBalls": [
+        "03",
+        "09",
+        "16",
+        "20",
+        "25",
+        "30"
+      ],
+      "blueBalls": [
+        "05"
+      ],
+      "prizePoolCent": 113407688500,
+      "poolBeforeCent": 117438512700,
+      "sourceTitle": "",
+      "sourceUrl": "http://www.lottost.cn/xxgk/ygkj/ssq/kjxq/?qh=2025011",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026129",
+      "drawDate": "2026-11-11",
+      "redBalls": [
+        "02",
+        "12",
+        "14",
+        "17",
+        "33"
+      ],
+      "blueBalls": [
+        "07",
+        "08"
+      ],
+      "prizePoolCent": 77600000000,
+      "poolBeforeCent": 75800000000,
+      "sourceTitle": "",
+      "sourceUrl": "https://m.lottery.gov.cn/mltsz/index.html",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026130",
+      "drawDate": "2026-11-12",
+      "redBalls": [
+        "01",
+        "02",
+        "06",
+        "16",
+        "20",
+        "28"
+      ],
+      "blueBalls": [
+        "02"
+      ],
+      "prizePoolCent": 115724379000,
+      "poolBeforeCent": 113407688500,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.cwl.gov.cn/c/2026/11/12/673142.shtml",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026130",
+      "drawDate": "2026-11-14",
+      "redBalls": [
+        "01",
+        "07",
+        "11",
+        "27",
+        "29"
+      ],
+      "blueBalls": [
+        "02",
+        "06"
+      ],
+      "prizePoolCent": 74300000000,
+      "poolBeforeCent": 77600000000,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.sporttery.cn/digitallottery/index.html",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026131",
+      "drawDate": "2026-11-15",
+      "redBalls": [
+        "01",
+        "10",
+        "19",
+        "26",
+        "31",
+        "33"
+      ],
+      "blueBalls": [
+        "15"
+      ],
+      "prizePoolCent": 121498544400,
+      "poolBeforeCent": 115724379000,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.cwl.gov.cn/ygkj/kjgg/",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026131",
+      "drawDate": "2026-11-16",
+      "redBalls": [
+        "02",
+        "11",
+        "18",
+        "19",
+        "29"
+      ],
+      "blueBalls": [
+        "04",
+        "07"
+      ],
+      "prizePoolCent": 74300000000,
+      "poolBeforeCent": 74300000000,
+      "sourceTitle": "",
+      "sourceUrl": "http://sports.sina.com.cn/l/2026-11-16/doc-iniyxynz2685221.shtml",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026132",
+      "drawDate": "2026-11-17",
+      "redBalls": [
+        "05",
+        "09",
+        "13",
+        "17",
+        "18",
+        "21"
+      ],
+      "blueBalls": [
+        "11"
+      ],
+      "prizePoolCent": 121589938000,
+      "poolBeforeCent": 121498544400,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.cwl.gov.cn/html5/ygkj/wqkjgg/kl8/",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026132",
+      "drawDate": "2026-11-18",
+      "redBalls": [
+        "02",
+        "09",
+        "16",
+        "26",
+        "35"
+      ],
+      "blueBalls": [
+        "06",
+        "11"
+      ],
+      "prizePoolCent": 75400000000,
+      "poolBeforeCent": 74300000000,
+      "sourceTitle": "",
+      "sourceUrl": "https://m.lottery.gov.cn/mltsz/index.html",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026133",
+      "drawDate": "2026-11-19",
+      "redBalls": [
+        "07",
+        "10",
+        "11",
+        "14",
+        "21",
+        "26"
+      ],
+      "blueBalls": [
+        "13"
+      ],
+      "prizePoolCent": 118011419700,
+      "poolBeforeCent": 121589938000,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.cwl.gov.cn/c/2026/11/19/673989.shtml",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026133",
+      "drawDate": "2026-11-21",
+      "redBalls": [
+        "01",
+        "02",
+        "06",
+        "08",
+        "09"
+      ],
+      "blueBalls": [
+        "02",
+        "05"
+      ],
+      "prizePoolCent": 6983000,
+      "poolBeforeCent": 75400000000,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.sporttery.cn/digitallottery/index.html",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026134",
+      "drawDate": "2026-11-22",
+      "redBalls": [
+        "04",
+        "05",
+        "10",
+        "17",
+        "21",
+        "32"
+      ],
+      "blueBalls": [
+        "08"
+      ],
+      "prizePoolCent": 118011419700,
+      "poolBeforeCent": 118011419700,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.cwl.gov.cn/ygkj/kjgg/",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026134",
+      "drawDate": "2026-11-23",
+      "redBalls": [
+        "04",
+        "15",
+        "17",
+        "24",
+        "31"
+      ],
+      "blueBalls": [
+        "06",
+        "09"
+      ],
+      "prizePoolCent": 76600000000,
+      "poolBeforeCent": 6983000,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.lottery.gov.cn/zst/dlt/?eqid=abb3eed600c609120000000364959688",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026135",
+      "drawDate": "2026-11-24",
+      "redBalls": [
+        "02",
+        "10",
+        "16",
+        "22",
+        "26",
+        "30"
+      ],
+      "blueBalls": [
+        "08"
+      ],
+      "prizePoolCent": 115498202300,
+      "poolBeforeCent": 118011419700,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.cwl.gov.cn/ygkj/kjgg/",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026135",
+      "drawDate": "2026-11-25",
+      "redBalls": [
+        "01",
+        "08",
+        "20",
+        "24",
+        "33"
+      ],
+      "blueBalls": [
+        "03",
+        "04"
+      ],
+      "prizePoolCent": 78600000000,
+      "poolBeforeCent": 76600000000,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.sporttery.cn/kj/kjlb.html?dlt",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026136",
+      "drawDate": "2026-11-26",
+      "redBalls": [
+        "09",
+        "11",
+        "22",
+        "27",
+        "30",
+        "33"
+      ],
+      "blueBalls": [
+        "05"
+      ],
+      "prizePoolCent": 114823143500,
+      "poolBeforeCent": 115498202300,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.cwl.gov.cn/c/2026/11/26/674636.shtml",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026136",
+      "drawDate": "2026-11-28",
+      "redBalls": [
+        "01",
+        "12",
+        "24",
+        "28",
+        "32"
+      ],
+      "blueBalls": [
+        "01",
+        "08"
+      ],
+      "prizePoolCent": 78600000000,
+      "poolBeforeCent": 78600000000,
+      "sourceTitle": "",
+      "sourceUrl": "https://open.500.com/iframe/kaijiang/dlt.php?theme=light&tt_font_size=m",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026137",
+      "drawDate": "2026-11-29",
+      "redBalls": [
+        "02",
+        "07",
+        "09",
+        "12",
+        "18",
+        "29"
+      ],
+      "blueBalls": [
+        "12"
+      ],
+      "prizePoolCent": 116226978000,
+      "poolBeforeCent": 114823143500,
+      "sourceTitle": "",
+      "sourceUrl": "https://m.fjcp.cn/kjgg.php?term=2024036&type=ssq",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026137",
+      "drawDate": "2026-11-30",
+      "redBalls": [
+        "01",
+        "06",
+        "10",
+        "17",
+        "26"
+      ],
+      "blueBalls": [
+        "02",
+        "05"
+      ],
+      "prizePoolCent": 0,
+      "poolBeforeCent": 78600000000,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.sporttery.cn/kj/kjlb.html?dlt",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026138",
+      "drawDate": "2026-12-01",
+      "redBalls": [
+        "02",
+        "14",
+        "19",
+        "21",
+        "24",
+        "27"
+      ],
+      "blueBalls": [
+        "10"
+      ],
+      "prizePoolCent": 120815941600,
+      "poolBeforeCent": 116226978000,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.cwl.gov.cn/c/2026/12/01/674969.shtml",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026138",
+      "drawDate": "2026-12-02",
+      "redBalls": [
+        "05",
+        "06",
+        "08",
+        "17",
+        "19"
+      ],
+      "blueBalls": [
+        "06",
+        "08"
+      ],
+      "prizePoolCent": 120800000000,
+      "poolBeforeCent": 78600000000,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.hljtycp.org.cn/superLotto/historicalRecord",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026139",
+      "drawDate": "2026-12-03",
+      "redBalls": [
+        "02",
+        "08",
+        "15",
+        "16",
+        "23",
+        "32"
+      ],
+      "blueBalls": [
+        "03"
+      ],
+      "prizePoolCent": 117500000000,
+      "poolBeforeCent": 120815941600,
+      "sourceTitle": "",
+      "sourceUrl": "http://m.toutiao.com/group/7715085859241886235/?upstream_biz=VolcEngine",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026139",
+      "drawDate": "2026-12-05",
+      "redBalls": [
+        "03",
+        "13",
+        "17",
+        "29",
+        "32"
+      ],
+      "blueBalls": [
+        "04",
+        "05"
+      ],
+      "prizePoolCent": 75100000000,
+      "poolBeforeCent": 120800000000,
+      "sourceTitle": "",
+      "sourceUrl": "https://open.500.com/iframe/kaijiang/dlt.php?theme=light&tt_font_size=m",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026140",
+      "drawDate": "2026-12-06",
+      "redBalls": [
+        "01",
+        "06",
+        "07",
+        "10",
+        "12",
+        "18"
+      ],
+      "blueBalls": [
+        "02"
+      ],
+      "prizePoolCent": 117455197200,
+      "poolBeforeCent": 117500000000,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.cwl.gov.cn/c/2026/12/06/675402.shtml",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026140",
+      "drawDate": "2026-12-07",
+      "redBalls": [
+        "02",
+        "04",
+        "12",
+        "18",
+        "27"
+      ],
+      "blueBalls": [
+        "05",
+        "12"
+      ],
+      "prizePoolCent": 75100000000,
+      "poolBeforeCent": 75100000000,
+      "sourceTitle": "",
+      "sourceUrl": "https://open.500.com/iframe/kaijiang/dlt.php?expect=221132022-10-5",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026141",
+      "drawDate": "2026-12-08",
+      "redBalls": [
+        "10",
+        "15",
+        "20",
+        "28",
+        "32",
+        "33"
+      ],
+      "blueBalls": [
+        "01"
+      ],
+      "prizePoolCent": 121033954200,
+      "poolBeforeCent": 117455197200,
+      "sourceTitle": "",
+      "sourceUrl": "https://m.fjcp.cn/kjgg.php?term=2026082&type=ssq",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026141",
+      "drawDate": "2026-12-09",
+      "redBalls": [
+        "01",
+        "02",
+        "06",
+        "18",
+        "34"
+      ],
+      "blueBalls": [
+        "08",
+        "11"
+      ],
+      "prizePoolCent": 78200000000,
+      "poolBeforeCent": 75100000000,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.sporttery.cn/kj/kjlb.html?dlt",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026142",
+      "drawDate": "2026-12-10",
+      "redBalls": [
+        "01",
+        "03",
+        "05",
+        "15",
+        "21",
+        "22"
+      ],
+      "blueBalls": [
+        "08"
+      ],
+      "prizePoolCent": 123612956100,
+      "poolBeforeCent": 121033954200,
+      "sourceTitle": "",
+      "sourceUrl": "https://m.fjcp.cn/kjgg.php?type=ssq&term=2025005",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026142",
+      "drawDate": "2026-12-12",
+      "redBalls": [
+        "13",
+        "23",
+        "28",
+        "31",
+        "35"
+      ],
+      "blueBalls": [
+        "03",
+        "09"
+      ],
+      "prizePoolCent": 0,
+      "poolBeforeCent": 78200000000,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.sporttery.cn/kj/kjlb.html?dlt",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026143",
+      "drawDate": "2026-12-13",
+      "redBalls": [
+        "07",
+        "15",
+        "17",
+        "21",
+        "27",
+        "30"
+      ],
+      "blueBalls": [
+        "14"
+      ],
+      "prizePoolCent": 164998123800,
+      "poolBeforeCent": 123612956100,
+      "sourceTitle": "",
+      "sourceUrl": "https://m.fjcp.cn/kjgg.php?term=2026082&type=ssq",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026143",
+      "drawDate": "2026-12-14",
+      "redBalls": [
+        "01",
+        "04",
+        "21",
+        "25",
+        "28"
+      ],
+      "blueBalls": [
+        "06",
+        "10"
+      ],
+      "prizePoolCent": 81144553981,
+      "poolBeforeCent": 78200000000,
+      "sourceTitle": "",
+      "sourceUrl": "https://www.js-lottery.com/gonggao/index.html",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "ssq",
+      "period": "2026144",
+      "drawDate": "2026-12-15",
+      "redBalls": [
+        "10",
+        "13",
+        "27",
+        "30",
+        "31",
+        "32"
+      ],
+      "blueBalls": [
+        "08"
+      ],
+      "prizePoolCent": 131620089300,
+      "poolBeforeCent": 164998123800,
+      "sourceTitle": "中国福利彩票“双色球”第2026144期开奖公告",
+      "sourceUrl": "https://www.cwl.gov.cn/c/2026/12/15/676363.shtml",
+      "confidence": "multi"
+    },
+    {
+      "lotteryType": "dlt",
+      "period": "2026144",
+      "drawDate": "2026-12-16",
+      "redBalls": [
+        "11",
+        "23",
+        "24",
+        "26",
+        "31"
+      ],
+      "blueBalls": [
+        "06",
+        "12"
+      ],
+      "prizePoolCent": 79170146216,
+      "poolBeforeCent": 81144553981,
+      "sourceTitle": "中国体育彩票12月16日开奖结果（华西都市报）",
+      "sourceUrl": "http://www.wccdaily.com.cn/shtml/hxdsb/20261217/255831.shtml",
+      "confidence": "multi"
+    }
+  ]
+}

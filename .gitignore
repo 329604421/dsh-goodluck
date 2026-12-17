@@ -1,0 +1,14 @@
+# 依赖与本机文件
+node_modules/
+.env
+.env.*
+*.tgz
+*.log
+.DS_Store
+Thumbs.db
+
+# 本机调试产物
+releases/
+.screenshots/
+.probe/
+GL_SHOT_OUT/
