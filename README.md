@@ -4,6 +4,8 @@ DSH 里的纯本地购彩台账：双色球与大乐透的票面记录、开奖�
 
 > 插件 id `goodluck`，npm 包 `dsh-goodluck`，仓库 `dsh-goodluck`。界面名「好运夹」，字标 `goodluck+`。
 
+> 本项目授权 [DSH Plugin](https://dsh-plugin.org/) 收录本仓库，并在该站展示插件信息。
+
 ## 安装
 
 ```bash
